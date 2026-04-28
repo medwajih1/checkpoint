@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+    <!-- viewport la zone visible de ta page sur les ecran phone desktop, tabllete-->
+        <meta name="viewport" content="width=device-width, initial-scale-1.0">
+        <title>HTML</title>
+        <link rel="icon" href="asset/peach.png">
+    </head>
+    <body>
+        <!-- spa single page application -->
+        <header>
+         <nav>
+            <!-- ul = unordered list -->
+            <ul>
+                <!-- li ==> une ligne de list -->
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+         </nav>
+        </header>
+        <main>
+        <section id="home">
+        <h2>Home</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/yU20m38Kwgw?si=hdt-jikgIFNlCCia" 
+        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>       
+        <section id="about">
+            <!-- h1 = balise de grandeur de titre 1  (h1 -> h6)-->
+            <h2>About</h2>
+            <p>Lorem ipsum dolor sit amet, 
+                consectetur adipisicing elit. 
+                Laudantium recusandae quasi 
+                pariatur laborum hic totam! 
+                Id provident maiores maxime 
+                quos quia mollitia cupiditate,
+                 ut cum, odio voluptatum quam 
+                 eligendi. Delectus.
+            </p>
+      </section>
+      <section id="services">
+            <h2>Services</h2>
+        <!-- balise de dÃ©finition-->
+            <dl> <!-- dl = definition list -->
+                <dt> <strong>HTML</strong></dt> <!-- dt = definition term -->
+                <dd>HyperText Markup Language</dd> <!-- dd = definition description -->
+                <dt> <b>CSS</b></dt>
+                <dd>Cascading Style Sheet</dd>
+                <dt>JS</dt>
+                <dd>JavaScript</dd>
+                </dl>
+      </section>
+      <section id="work">   
+            <h2>Work</h2>
+            <table border="1">
+                <tr> <!-- tr = table row -->
+                    <th>Name</th> <!-- th = table header -->
+                    <th>Age</th>
+                    <th>City</th>
+                </tr>
+                <tr>
+                    <td>John Doe</td> <!-- td = table data -->
+                    <td>30</td>
+                    <td>New York</td>
+                </tr>
+                <tr>
+                    <td>Jane Smith</td>
+                    <td>25</td>
+                    <td>Los Angeles</td>
+                </tr>
+                </table>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <form >
+            <label for="name">Name:</label>
+            <input type="text"  required placeholder="entrer votre nom"><br><br>
+            <label for="email">Email:</label>
+            <input type="email"  required placeholder="entrer votre email"><br><br>
+            <label for="message">Message:</label><br>
+            <textarea rows="4" cols="50" required placeholder="entrer votre text"></textarea><br><br>
+            <button> Envoyer</button>
+            </form>
+
+
+      </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 My Website. All rights reserved.</p>
+            <a href="#top">Take me tothe top</a>
+        </footer>
+    </body>
+</html>
